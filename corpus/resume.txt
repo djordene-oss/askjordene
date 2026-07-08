@@ -12,7 +12,8 @@ University of Maryland Global Campus, College Park, MD
 B.S. Neuroscience and Biology | Minor: African American & Africana Studies	May 2019
 Ursinus College, Collegeville, PA
 PROFESSIONAL EXPERIENCE
-ServiceNow UX Developer | FDIC – Arlington, VA	June 2025 – Present
+IT Student Trainee — Pathways Internship Program | FDIC – Arlington, VA	July 2024 – Present
+ServiceNow UX Development Rotation (June 2025 – Present)
 •	Design, configure, and maintain enterprise ServiceNow workflows, catalog items, and dynamic forms supporting IT service delivery.
 •	Implement conditional logic and data validation rules to ensure accurate data collection and reliable downstream processing across end user service requests.
 •	Support end-to-end system integration and deployment activities across Dev, Test, and Production environments, ensuring minimal service disruption during transitions.
@@ -20,12 +21,12 @@ ServiceNow UX Developer | FDIC – Arlington, VA	June 2025 – Present
 •	Collaborate with data strategy and IT teams to align service workflows with enterprise standards, contributing to continuous process improvement.
 •	Participate in Agile ceremonies to refine system requirements, prioritize enhancements, and maintain service availability and performance.
 •	Prepare and maintain technical documentation including workflow diagrams, process specifications, and catalog item configurations.
-Data Strategist | FDIC – Arlington, VA	Jan 2025 – June 2025
+Data Strategy Rotation, Chief Data Officer Staff (Jan 2025 – June 2025)
 •	Supported data governance and metadata standardization initiatives, improving accessibility of the agency's Data Catalog for internal stakeholders.
 •	Co-led planning and coordination for the FDIC Internal Data Summit (900+ attendees), focused on AI, analytics, and geospatial technology in financial oversight.
 •	Contributed to Data Lake optimization efforts and authored documentation supporting ELT process improvements.
 •	Analyzed data quality trends and delivered recommendations to improve usability and consistency of enterprise data assets.
-IT Platform Analyst | FDIC – Arlington, VA	July 2024 – Jan 2025
+Platform Services Rotation (July 2024 – Jan 2025)
 •	Researched and evaluated emerging IT solutions including Salesforce and ServiceNow, supporting technology modernization planning.
 •	Monitored daily operations of platform services, managed SharePoint updates, and maintained Kanban workflows to improve data tracking and operational efficiency.
 •	Collaborated with cross-functional teams to define system requirements, conduct application testing, and implement automation solutions for end user services.
@@ -40,10 +41,11 @@ Database Administrator| Chaveran Institute of Technology – Bowie, MD	Mar 2022 
 •	Authored and maintained technical documentation including system diagrams, backup procedures, and performance tuning specifications.
 •	Partnered with development teams to align database architecture with business requirements and long-term system improvement goals.
 KEY PROJECTS
-CareConnect – Healthcare Coordination Mobile App (Master's capstone project)
+CareConnect – Healthcare Coordination Mobile App
 Built a compliance-driven cross-platform mobile application (Flutter, Spring Boot, PostgreSQL) for caregivers, implementing activity logging, incident reporting, and client profile management. Leveraged AI-powered tooling (Cursor IDE) to accelerate development and maintain code quality in an Agile team environment.
 EHR Data Visualization Dashboard
-Designed a cloud-based dashboard integrating Python, SQL, and data visualization tools to display patient and prescription trends, supporting data-driven clinical insights.
+Designed a dashboard integrating Python and SQL to consolidate electronic health record metrics from multiple sources into interactive visualizations, supporting monitoring of data quality, operational performance, and reporting trends. Built as a graduate course project at UMGC.
 AWARDS & RECOGNITION
 •	FDIC Group STAR Award – Data Summit 2025: Recognized for coordination contributions to a 900+ attendee agency-wide technology summit.
 •	FDIC Individual STAR Award – ServiceNow UX: Recognized for independently developing and deploying production catalog items with no prior ServiceNow platform experience.
+
