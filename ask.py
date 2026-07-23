@@ -11,7 +11,7 @@ for path in sorted(Path("corpus").glob("*.txt")):
     docs.append(f"--- From {path.name} ---\n{path.read_text()}")
 corpus = "\n\n".join(docs)
 
-question = "What clearances does JD hold?"
+question = "Does JD need visa sponsorship?"
 
 response = client.messages.create(
     model="claude-sonnet-4-6",

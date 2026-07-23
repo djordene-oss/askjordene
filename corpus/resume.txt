@@ -1,17 +1,23 @@
 JORDENE DOWNER
-Washington, DC | Open to Relocate | djordene@gmail.com | 240-425-3732
+
+Washington, DC | Open to Relocate | djordene@gmail.com
+
 PROFESSIONAL SUMMARY
 Information Technology professional with a Master of Science in Software Engineering. Experienced in enterprise platform administration, end user service support, system integration, and IT operations across federal environments. Skilled in ServiceNow, Python, SQL, and cloud-based technologies, with a track record of improving service workflows, maintaining data integrity, and supporting technology modernization initiatives. Adept at technical documentation, cross-functional collaboration, and translating user needs into scalable system improvements.
+
 TECHNICAL SKILLS
 Languages: Python, SQL, Java, JavaScript | Frameworks: React, Flutter, Spring Boot
 Platforms: ServiceNow, Salesforce, Oracle, Tableau, SharePoint | Operating Systems: Windows, macOS, Linux
 Security Clearance: DoD Secret and Public Trust
+
 EDUCATION
 M.S. Information Technology: Software Engineering	May 2026
 University of Maryland Global Campus, College Park, MD
 B.S. Neuroscience and Biology | Minor: African American & Africana Studies	May 2019
 Ursinus College, Collegeville, PA
+
 PROFESSIONAL EXPERIENCE
+
 IT Student Trainee — Pathways Internship Program | FDIC – Arlington, VA	July 2024 – Present
 ServiceNow UX Development Rotation (June 2025 – Present)
 •	Design, configure, and maintain enterprise ServiceNow workflows, catalog items, and dynamic forms supporting IT service delivery.
@@ -21,25 +27,30 @@ ServiceNow UX Development Rotation (June 2025 – Present)
 •	Collaborate with data strategy and IT teams to align service workflows with enterprise standards, contributing to continuous process improvement.
 •	Participate in Agile ceremonies to refine system requirements, prioritize enhancements, and maintain service availability and performance.
 •	Prepare and maintain technical documentation including workflow diagrams, process specifications, and catalog item configurations.
+
 Data Strategy Rotation, Chief Data Officer Staff (Jan 2025 – June 2025)
 •	Supported data governance and metadata standardization initiatives, improving accessibility of the agency's Data Catalog for internal stakeholders.
 •	Co-led planning and coordination for the FDIC Internal Data Summit (900+ attendees), focused on AI, analytics, and geospatial technology in financial oversight.
 •	Contributed to Data Lake optimization efforts and authored documentation supporting ELT process improvements.
 •	Analyzed data quality trends and delivered recommendations to improve usability and consistency of enterprise data assets.
+
 Platform Services Rotation (July 2024 – Jan 2025)
 •	Researched and evaluated emerging IT solutions including Salesforce and ServiceNow, supporting technology modernization planning.
 •	Monitored daily operations of platform services, managed SharePoint updates, and maintained Kanban workflows to improve data tracking and operational efficiency.
 •	Collaborated with cross-functional teams to define system requirements, conduct application testing, and implement automation solutions for end user services.
 •	Provided technical support and troubleshooting for platform and software issues, escalating and documenting resolutions to improve future support processes.
+
 Data Integrity & Case Investigator Specialist | Rhode Island Dept. of Health 	Aug 2021 – Mar 2024
 •	Managed, analyzed, and maintained large-scale public health datasets using Salesforce and SQL in a multi-user, high-availability environment.
 •	Supported geospatial and demographic data validation for 10,000+ records, ensuring accuracy and consistency of statewide health data reporting.
 •	Delivered data insights and visualizations to improve health data accuracy and support decision-making across agency stakeholders.
+
 Database Administrator| Chaveran Institute of Technology – Bowie, MD	Mar 2022 – Dec 2023
 •	Developed automated SQL scripts for database backup and recovery across 40+ databases, improving reliability and reducing manual intervention.
 •	Optimized system performance in Oracle 19C and Linux environments, achieving a 20% reduction in query response times.
 •	Authored and maintained technical documentation including system diagrams, backup procedures, and performance tuning specifications.
 •	Partnered with development teams to align database architecture with business requirements and long-term system improvement goals.
+
 KEY PROJECTS
 CareConnect – Healthcare Coordination Mobile App
 Built a compliance-driven cross-platform mobile application (Flutter, Spring Boot, PostgreSQL) for caregivers, implementing activity logging, incident reporting, and client profile management. Leveraged AI-powered tooling (Cursor IDE) to accelerate development and maintain code quality in an Agile team environment.

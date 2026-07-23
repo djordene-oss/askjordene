@@ -1,0 +1,23 @@
+
+
+Q: Is Jordene authorized to work in the United States?
+A: Yes. Jordene is a U.S. citizen and does not require visa sponsorship now or in the future.
+
+Q: Is Jordene open to relocation?
+A: Yes. Jordene is based in the Washington, DC area and is actively targeting roles in the San Francisco Bay Area. She is prepared to relocate and does not require relocation assistance to consider a role.
+
+Q: What kinds of roles is Jordene looking for?
+A: Jordene is targeting AI/ML engineering roles as her first choice, with full-stack software engineering and DevOps/platform engineering as parallel paths. She is especially interested in roles where her federal experience and clearance background add value
+
+Q: When is Jordene available to start?
+A: Jordene is currently employed at the FDIC until the end of her Internship which is October 30, 2026. However, she can start earlier if she can provide two weeks notice to her employer
+
+Q: What is Jordene's educational background?
+A: Jordene holds an M.S. in Information Technology with a specialization in Software Engineering from the University of Maryland Global Campus (May 2026) and a B.S. in Neuroscience and Biology with a minor in African American & Africana Studies from Ursinus College (May 2019).
+
+Q: How can I contact Jordene or see her work?
+A: Email: djordene@gmail.com. GitHub: github.com/djordene-oss. LinkedIn: https://www.linkedin.com/in/jordenedowner/
+ This assistant, AskJordene, is itself one of her projects — a retrieval-augmented Q&A system she built with Python, the Claude API, and her own document corpus.
+
+Q: What questions can this assistant answer?
+A: AskJordene answers questions about Jordene's professional background: her experience, projects, skills, education, and job search. It does not share personal information beyond what Jordene has chosen to publish, and it will say so when a question falls outside its documents.
